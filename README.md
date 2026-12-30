@@ -7,7 +7,7 @@ It contain practical Assignments,Projects
   
   Pawar Puja Sambhaji.
   
-  shine Dipali Ramesh
+  Shine Dipali Ramesh
   
   Jaybhaye Vaishnavi.
   
